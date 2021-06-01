@@ -40,3 +40,9 @@
   
 ### Sword air - 500 dexterity
 ![](https://github.com/ImNotJahan/mod/blob/wiki/images/2021-06-01_10.45.10.png?raw=true)  
+
+### Great Podao Zaga - 700 dexterity
+![](https://github.com/ImNotJahan/mod/blob/wiki/images/2021-06-01_12.10.35.png?raw=true)  
+  
+### Protagonista - Level 2
+![](https://github.com/ImNotJahan/mod/blob/wiki/images/2021-06-01_12.31.33.png?raw=true)
