@@ -45,4 +45,6 @@
 ![](https://github.com/ImNotJahan/mod/blob/wiki/images/2021-06-01_12.10.35.png?raw=true)  
   
 ### Protagonista - Level 2
-![](https://github.com/ImNotJahan/mod/blob/wiki/images/2021-06-01_12.31.33.png?raw=true)
+![](https://github.com/ImNotJahan/mod/blob/wiki/images/2021-06-01_12.31.33.png?raw=true)  
+
+You can also change/add new smithing recipes/dexterity requirements, just keep in mind that every smithing recipe requires a dexterity requirement, even if it's just set to 0.
