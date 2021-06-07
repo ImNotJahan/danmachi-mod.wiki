@@ -1,4 +1,4 @@
-## Items
+# Items
 ### Mob drops
 goblin_fang  
 unicorn_horn  
@@ -64,7 +64,7 @@ magic_stone_compass
 guide_book  
 griomire  
 
-## Blocks
+# Blocks
 ### Metal blocks
 orichalcum_block  
 adamantite_block  
@@ -89,7 +89,7 @@ magic_stone_lamp
 raging_inferno  
 dungeon_portal  
 
-## Entities
+# Entities
 goblin  
 kobold  
 killer_ant  
