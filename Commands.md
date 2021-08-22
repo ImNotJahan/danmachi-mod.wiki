@@ -36,7 +36,7 @@ You can get an element of your status with this in the format:
 You can set an element of your status with this in the format:
 `danmachilog status set <stat> <value>`
 
-### `danmachilog status` stats
+### Stats for danmachilog status get & set
 * falna
 * strength
 * endurance
